@@ -1,0 +1,15 @@
+{
+  "name": "music-webhook-panel",
+  "version": "1.0.0",
+  "description": "Roblox Music Webhook Panel",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'No build step required'"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0"
+  },
+  "devDependencies": {
+    "vercel": "^33.0.0"
+  }
+}
